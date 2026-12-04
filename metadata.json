@@ -1,0 +1,6 @@
+{
+  "name": "FPScope",
+  "description": "FPS Monitor & Phone Checker for real-time frame rate monitoring, hardware diagnostics, benchmarks, and second-hand phone health reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
